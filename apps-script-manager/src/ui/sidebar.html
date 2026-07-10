@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <style>
+      body { font-family: Arial, sans-serif; padding: 16px; color: #1f2937; }
+      h1 { color: #009944; font-size: 18px; }
+      button { width: 100%; padding: 10px; margin-top: 8px; border: none; border-radius: 6px; background: #009944; color: white; cursor: pointer; }
+      .note { margin-top: 16px; font-size: 12px; color: #6b7280; }
+    </style>
+  </head>
+  <body>
+    <h1>広告レポート管理</h1>
+    <button onclick="google.script.run.ManagerBootstrap_createSheets()">管理シート作成</button>
+    <button onclick="google.script.run.Manager_validateSettings()">設定チェック</button>
+    <p class="note">Google広告データ取得はGoogle Ads Scripts側で実行します。</p>
+  </body>
+</html>

@@ -1,10 +1,24 @@
 # google-ads-report-automation
 
-Google広告スクリプトとGoogleスプレッドシートを使った、月次広告レポート自動化システム。
+Google広告スクリプトとGoogleスプレッドシートを組み合わせた、月次広告レポート自動化システム。
 
-## 方針
+## 構成
 
-- Google広告スクリプトは実行エンジン
-- 管理スプレッドシートは設定DB
-- レポートはアカウント・案件単位で毎月新規生成
-- GitHubはコード管理用
+```text
+google-ads-report-automation/
+├── apps-script-manager/     # 管理スプレッドシート側GAS
+├── google-ads-script/       # Google広告MCCスクリプト
+├── docs/                    # 設計・ADR
+├── templates/               # レポートテンプレート関連
+└── scripts/                 # 補助スクリプト
+```
+
+## 重要
+
+ID・認証情報はコミット禁止。
+
+- Google広告アカウントID
+- スプレッドシートID
+- フォルダID
+- テンプレートID
+- OAuth/認証情報
